@@ -1,0 +1,24 @@
+name: smart_legal_consent_kit
+description: >-
+  Play Store privacy/terms viewer, domain disclaimers (medical, financial, AI),
+  mandatory AI output flag/report sheet, and 2-step Delete All My Data kit for
+  Flutter with Material 3 EN/Bangla UI.
+version: 0.1.0
+repository: https://github.com/Keshab1997/smart_legal_consent_kit
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+  flutter: '>=3.22.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.2.2
+
+dev_dependencies:
+  flutter_lints: ^5.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
